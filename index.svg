@@ -9,7 +9,7 @@
       ]]></style>
       <script><![CDATA[
 (() => {
-  window.__PZ_ORIGIN__ = "https://petezah-ochre.vercel.app";
+  window.__PZ_ORIGIN__ = "http://cdn.jsdelivr.net/gh/akasula09/Hub@main/";
   window.__PZ_CACHE__ = "03-12-2026";
   try {
     if (localStorage.getItem("pz_xmas_dec2026") !== "true") {
